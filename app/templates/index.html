@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}{{ titulo }}{% endblock %}
+
+{% block content %}
+  <section class="hero">
+    <h1>{{ titulo }}</h1>
+    <p>Plantilla mínima de WebApp con Flask, Jinja2 y pruebas automatizadas.</p>
+    <a class="button" href="{{ url_for('main.index') }}">Empezar</a>
+  </section>
+{% endblock %}
